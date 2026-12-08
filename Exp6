@@ -1,0 +1,39 @@
+
+#include <stdio.h>
+
+int main() {
+    // Different data types
+    int a = 10, b = 3;
+    char ch = 'A';
+    float f = 12.5f;
+    double d = 25.6789;
+
+    // Type modifiers
+    short int s = 100;
+    long int l = 100000L;
+    unsigned int u = 50;
+    long long int ll = 123456789LL;
+
+    // Display values and sizes
+    printf("=== Basic Data Types ===\n");
+    printf("Integer: %d, Size: %zu bytes\n", a, sizeof(a));
+    printf("Character: %c, Size: %zu bytes\n", ch, sizeof(ch));
+    printf("Float: %.2f, Size: %zu bytes\n", f, sizeof(f));
+    printf("Double: %.4f, Size: %zu bytes\n", d, sizeof(d));
+
+    printf("\n=== Type Modifiers ===\n");
+    printf("Short int: %hd, Size: %zu bytes\n", s, sizeof(s));
+    printf("Long int: %ld, Size: %zu bytes\n", l, sizeof(l));
+    printf("Unsigned int: %u, Size: %zu bytes\n", u, sizeof(u));
+    printf("Long long int: %lld, Size: %zu bytes\n", ll, sizeof(ll));
+
+    // Arithmetic operations
+    printf("\n=== Arithmetic Operations ===\n");
+    printf("a + b = %d\n", a + b);
+    printf("a - b = %d\n", a - b);
+    printf("a * b = %d\n", a * b);
+    printf("a / b = %d\n", a / b);
+    printf("a %% b = %d\n", a % b);
+
+    return 0;
+}
