@@ -1,0 +1,37 @@
+#include <stdio.h>
+
+#define PI 3.14159   // Constant using a macro
+
+int globalVar = 100; // Global variable
+
+int main() {
+    // Variable declarations and assignments
+    int age = 20;
+    float height = 5.8f;
+    char grade = 'A';
+
+    // Constant declaration
+    const int MAX_MARKS = 100;
+
+    // Naming convention examples
+    int studentAge = 20;    
+    int student_age = 21;   
+
+    // Local variable (scope: main function)
+    int localVar = 50;
+
+    // Printing variable values
+    printf("Age: %d\n", age);
+    printf("Height: %.2f\n", height);
+    printf("Grade: %c\n", grade);
+    printf("Maximum Marks: %d\n", MAX_MARKS);
+    printf("PI: %.5f\n", PI);
+
+    printf("Student Age (camelCase): %d\n", studentAge);
+    printf("Student Age (snake_case): %d\n", student_age);
+
+    printf("Global Variable: %d\n", globalVar);
+    printf("Local Variable: %d\n", localVar);
+
+    return 0;
+}
